@@ -308,7 +308,6 @@ function scene(cv: Canvas, kind: string, x: number, y: number, w: number, h: num
     case "globe": { // world globe over a horizon
       cv.rect(x, y + h * 0.72, w, h * 0.28, GREEN_D);
       cv.circle(cx, cy - h * 0.06, h * 0.34, [70, 130, 180]);
-      cv.circle(cx, cy - h * 0.06, h * 0.34, [70, 130, 180]);
       // meridians + equator
       cv.vline(cx, Math.round(cy - h * 0.4), Math.round(h * 0.68), 3, WHITE);
       cv.hline(Math.round(cx - h * 0.34), Math.round(cy - h * 0.06), Math.round(h * 0.68), 3, WHITE);
